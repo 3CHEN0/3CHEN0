@@ -1,7 +1,6 @@
-## Hi there 👋
 # Zerong Chen
 
-Student at Fuzhou University.
+Student at Fuzhou University 👋.
 
 Email: [102301438@fzu.edu.cn](mailto:102301438@fzu.edu.cn)
 
