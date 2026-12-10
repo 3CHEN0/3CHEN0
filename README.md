@@ -1,8 +1,4 @@
-# Zerong Chen
-
-Student at Fuzhou University 👋.
-
-Email: [102301438@fzu.edu.cn](mailto:102301438@fzu.edu.cn)
+# Toi Toi Toi
 
 <!--
 **3CHEN0/3CHEN0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
